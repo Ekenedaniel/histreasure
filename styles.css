@@ -1,0 +1,53 @@
+:root{
+  --bg:#f7fafc;
+  --card:#fff;
+  --muted:#6b7280;
+  --accent:#0ea5a4;
+  --danger:#ef4444;
+  --radius:10px;
+  --gap:14px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#111;line-height:1.35}
+.app{max-width:1100px;margin:18px auto;padding:18px}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top h1{font-size:1.25rem;margin:0}
+.teacher-area{display:flex;gap:8px;align-items:center}
+.teacher-area input{padding:8px;border-radius:8px;border:1px solid #d1d5db}
+.teacher-area button{padding:8px 12px;border-radius:8px;background:var(--accent);border:none;color:white;cursor:pointer}
+
+.main-grid{display:grid;grid-template-columns:320px 1fr;gap:16px;margin-top:18px}
+.panel{background:var(--card);padding:14px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(17,24,39,0.06)}
+.panel.wide{min-height:420px}
+label{display:block;margin-bottom:10px;font-size:0.95rem}
+input{width:100%;padding:10px;border:1px solid #e6e9ee;border-radius:8px}
+.row{display:flex;gap:8px;align-items:center;margin-top:8px}
+.row input{flex:1}
+.row button{padding:8px 10px;border-radius:8px;border:none;background:#2563eb;color:#fff;cursor:pointer}
+
+.note{font-size:0.9rem;color:var(--muted);margin-top:8px}
+.small{font-size:0.82rem;color:var(--muted);margin-top:10px}
+
+.table-wrap{overflow:auto;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:0.95rem}
+thead th{padding:8px;background:#f1f5f9;position:sticky;top:0;text-align:left}
+tbody td{padding:8px;border-top:1px solid #eef2f7}
+input.score{width:70px;padding:6px;border-radius:6px;border:1px solid #e2e8f0}
+.btn-plain{background:#e2e8f0;border:none;padding:6px 8px;border-radius:6px;cursor:pointer}
+.action-delete{background:var(--danger);color:white;border:none;padding:6px 8px;border-radius:6px;cursor:pointer}
+
+.meta{display:flex;gap:12px;align-items:center;color:var(--muted);margin-bottom:8px}
+
+.totals{margin-top:12px;color:var(--muted)}
+
+.footer{text-align:center;margin-top:16px;color:var(--muted);font-size:0.86rem}
+
+/* responsive */
+@media (max-width:800px){
+  .main-grid{grid-template-columns:1fr; }
+  .panel.wide{min-height:320px}
+  input.score{width:52px}
+}
